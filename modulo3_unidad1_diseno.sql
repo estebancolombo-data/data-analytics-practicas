@@ -1,5 +1,19 @@
-Create Database	Modulo3_U1;
+/*
+===============================================================================
+PROYECTO: Práctica Módulo 3 - Unidad 1 (Diseño DDL y Tipos de Datos)
+AUTOR:    Esteban Colombo
+MOTOR:    Microsoft SQL Server
+===============================================================================
+*/
 
+-- Creación y selección de la base de datos
+CREATE DATABASE Modulo3_U1;
+GO
+
+USE Modulo3_U1;
+GO
+
+-- Creación de la tabla de Clientes
 CREATE TABLE clientes (
     id_cliente INT PRIMARY KEY,       -- Entero y PK: identificador único del cliente
     nombre VARCHAR(100) NOT NULL,     -- Texto variable (hasta 100 caracteres), obligatorio
